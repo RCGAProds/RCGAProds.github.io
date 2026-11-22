@@ -7,9 +7,9 @@ const wishlistGames = [
     "type": "game",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/13570/header.jpg?t=1764776065",
     "description": "Vive uno de los juegos de acción y sigilo más aclamados de la historia por la crítica. Descubre una conspiración que te toca de cerca e impide la Tercera Guerra Mundial.",
-    "price": "9,99€",
-    "originalPrice": null,
-    "discount": 0,
+    "price": "2,49€",
+    "originalPrice": "9,99€",
+    "discount": 75,
     "isFree": false,
     "categories": [
       {
@@ -46,9 +46,9 @@ const wishlistGames = [
     "type": "game",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/17390/header.jpg?t=1777486064",
     "description": "Be the architect of your own universe with Spore, an exciting single-player adventure. From Single Cell to Galactic God, evolve your creature in a universe of your own creations.",
-    "price": "19,99€",
-    "originalPrice": null,
-    "discount": 0,
+    "price": "3,99€",
+    "originalPrice": "19,99€",
+    "discount": 80,
     "isFree": false,
     "categories": [
       {
@@ -548,9 +548,9 @@ const wishlistGames = [
     "type": "game",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/310790/header.jpg?t=1573065014",
     "description": "¡Vive la evolución total de la premiada franquicia Geometry Wars y destruye oleadas de enemigos en una cuadrícula 3D en este frenético shooter arcade!",
-    "price": "14,99€",
-    "originalPrice": null,
-    "discount": 0,
+    "price": "7,49€",
+    "originalPrice": "14,99€",
+    "discount": 50,
     "isFree": false,
     "categories": [
       {
@@ -1011,9 +1011,9 @@ const wishlistGames = [
     "type": "game",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/412020/header.jpg?t=1750772804",
     "description": "Huye de las ruinas devastadas del metro de Moscú y embárcate en un viaje épico por todo el continente en las estepas de la Rusia postapocalíptica. Explora niveles no lineales enormes, sobrevive en un mundo abierto y sigue una narrativa apasionante que abarca todo un año en la mayor aventura de Metro hasta ahora.",
-    "price": "29,99€",
-    "originalPrice": null,
-    "discount": 0,
+    "price": "2,99€",
+    "originalPrice": "29,99€",
+    "discount": 90,
     "isFree": false,
     "categories": [
       {
@@ -1433,7 +1433,7 @@ const wishlistGames = [
     "dateAdded": 1614889253,
     "name": "SCUM",
     "type": "game",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/513710/a33eb72f52841f591b296f78e46824d7aabb2c87/header.jpg?t=1794413042",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/513710/a33eb72f52841f591b296f78e46824d7aabb2c87/header.jpg?t=1794834746",
     "description": "Adéntrate en SCUM, un juego de supervivencia en un mundo abierto cuya personalización de personaje definirá cómo eres. Saquea, fabrica, caza, construye y lucha para sobrevivir en una isla donde cada opción afecta a tu destino. Sobrevive. Sé letal. Hazte más fuerte.",
     "price": "44,99€",
     "originalPrice": null,
@@ -1473,6 +1473,10 @@ const wishlistGames = [
         "description": "Logros de Steam"
       },
       {
+        "id": 28,
+        "description": "Compat. total con mando"
+      },
+      {
         "id": 29,
         "description": "Cromos de Steam"
       },
@@ -1487,6 +1491,10 @@ const wishlistGames = [
       {
         "id": 78,
         "description": "Dificultad ajustable"
+      },
+      {
+        "id": 57,
+        "description": "Compatible con DualSense"
       },
       {
         "id": 69,
@@ -1786,7 +1794,7 @@ const wishlistGames = [
     "dateAdded": 1729296988,
     "name": "Deep Rock Galactic",
     "type": "game",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/548430/37b58a6c4816ee60b0ca97cb6724d6e904c58c41/header.jpg?t=1792497307",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/548430/37b58a6c4816ee60b0ca97cb6724d6e904c58c41/header.jpg?t=1794917410",
     "description": "Deep Rock Galactic es un FPS cooperativo para 1 a 4 jugadores. Juega con unos fornidos enanos espaciales en entornos 100 % destructibles, formados por cuevas generadas proceduralmente e interminables hordas de monstruos alienígenas.",
     "price": "29,99€",
     "originalPrice": null,
@@ -1895,9 +1903,9 @@ const wishlistGames = [
     "type": "game",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553850/1ce535d4e78dacd9c834b3966eef37a25fc7cffb/header_spanish.jpg?t=1793395133",
     "description": "La última línea de ataque de la galaxia. Alístate en los Helldivers y únete a la lucha por la libertad en una galaxia hostil en un juego de disparos en tercera persona rápido, frenético y feroz.",
-    "price": "39,99€",
-    "originalPrice": null,
-    "discount": 0,
+    "price": "29,99€",
+    "originalPrice": "39,99€",
+    "discount": 25,
     "isFree": false,
     "categories": [
       {
@@ -2515,9 +2523,9 @@ const wishlistGames = [
     "type": "game",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/820520/header.jpg?t=1789672974",
     "description": "Ponte en la piel de los mejores agentes secretos del mundo en este juego multijugador de sigilo y subterfugio sociales. Cuando trabajas para DECEIVE INC., no existe el juego sucio.",
-    "price": "19,99€",
-    "originalPrice": null,
-    "discount": 0,
+    "price": "1,99€",
+    "originalPrice": "19,99€",
+    "discount": 90,
     "isFree": false,
     "categories": [
       {
@@ -2899,9 +2907,9 @@ const wishlistGames = [
     "type": "game",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/962130/header.jpg?t=1768264530",
     "description": "The world is a vast, beautiful and dangerous place – especially when you have been shrunk to the size of an ant. Can you thrive alongside the hordes of giant insects, fighting to survive the perils of the backyard?",
-    "price": "39,99€",
-    "originalPrice": null,
-    "discount": 0,
+    "price": "15,99€",
+    "originalPrice": "39,99€",
+    "discount": 60,
     "isFree": false,
     "categories": [
       {
@@ -2970,9 +2978,9 @@ const wishlistGames = [
     "type": "game",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1017900/header.jpg?t=1763053714",
     "description": "Age of Empires, el juego que definió los fundamentos de la estrategia en tiempo real y dejó un legado de 20 años de duración, regresa con mecánicas modernizadas, gráficos en 4K, batallas multijugador para 8 personas y mucho más. Bienvenido de nuevo a la historia.",
-    "price": "19,99€",
-    "originalPrice": null,
-    "discount": 0,
+    "price": "13,39€",
+    "originalPrice": "19,99€",
+    "discount": 33,
     "isFree": false,
     "categories": [
       {
@@ -3304,9 +3312,9 @@ const wishlistGames = [
     "type": "game",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1119730/edbc791f576913bd2b7d3aeeed8bc5dd73614872/header.jpg?t=1790339525",
     "description": "Constructor. Granjero. Cazador. Comerciante. Está claro que llevar un rancho no es un trabajo cualquiera. ¿Crees que tienes lo que hace falta para transformar la deteriorada hacienda de tu familia en el rancho más próspero del valle? Pues entonces sal a la aventura en este cautivador simulador de mundo abierto para uno o varios jugadores.",
-    "price": "24,99€",
-    "originalPrice": null,
-    "discount": 0,
+    "price": "3,74€",
+    "originalPrice": "24,99€",
+    "discount": 85,
     "isFree": false,
     "categories": [
       {
@@ -3371,9 +3379,9 @@ const wishlistGames = [
     "type": "game",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1138850/header.jpg?t=1780480028",
     "description": "Usa las manos y brazos de un astronauta espacial de la década de 1970 y ábrete paso empujando, tirando y girando elementos en diferentes escenarios estelares cada vez más complicados: no hay gravedad, nada permanece inmóvil, no hay nada seguro y nada es sencillo.",
-    "price": "5,99€",
-    "originalPrice": "23,99€",
-    "discount": 75,
+    "price": "19,50€",
+    "originalPrice": null,
+    "discount": 0,
     "isFree": false,
     "categories": [
       {
@@ -3529,9 +3537,9 @@ const wishlistGames = [
     "type": "game",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1211630/header.jpg?t=1728584652",
     "description": "Five new games: the hit threequel Quiplash 3, the collaborative chaos of The Devils and the Details, the fierce drawing game Champ’d Up, the speech game Talking Points and the guessing game Blather 'Round. Use phones or tablets as controllers and play with up to 8 players, and an audience of 10,000!",
-    "price": "29,99€",
-    "originalPrice": null,
-    "discount": 0,
+    "price": "16,49€",
+    "originalPrice": "29,99€",
+    "discount": 45,
     "isFree": false,
     "categories": [
       {
@@ -3754,9 +3762,9 @@ const wishlistGames = [
     "type": "game",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1225560/header.jpg?t=1777484649",
     "description": "Unravel es un juego de plataformas basado en la física. Yarny, un personaje hecho de una hebra de lana, vivirá una aventura que desborda la realidad.",
-    "price": "19,99€",
-    "originalPrice": null,
-    "discount": 0,
+    "price": "2,99€",
+    "originalPrice": "19,99€",
+    "discount": 85,
     "isFree": false,
     "categories": [
       {
@@ -3805,9 +3813,9 @@ const wishlistGames = [
     "type": "game",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1225570/header.jpg?t=1777389655",
     "description": "Cuando cortas con el pasado, se forman nuevos vínculos.",
-    "price": "19,99€",
-    "originalPrice": null,
-    "discount": 0,
+    "price": "2,99€",
+    "originalPrice": "19,99€",
+    "discount": 85,
     "isFree": false,
     "categories": [
       {
@@ -4248,9 +4256,9 @@ const wishlistGames = [
     "type": "game",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1329500/header.jpg?t=1785516646",
     "description": "¡Arañas con espadas láser! Pelea a muerte o forma un equipo para rechazar enjambres de enemigos salvajes. Lucha y dispara para cruzar el mapa mientras realizas vistosos de parkour.",
-    "price": "5,99€",
-    "originalPrice": "14,99€",
-    "discount": 60,
+    "price": "14,99€",
+    "originalPrice": null,
+    "discount": 0,
     "isFree": false,
     "categories": [
       {
@@ -4481,9 +4489,9 @@ const wishlistGames = [
     "type": "game",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/header_spanish.jpg?t=1777395376",
     "description": "Embárcate en la aventura de tu vida en It Takes Two. Invita a un amigo a acompañarte gratis con el Pase de amigo* para colaborar en una gran variedad de desafíos deliciosamente rompedores.",
-    "price": "39,99€",
-    "originalPrice": null,
-    "discount": 0,
+    "price": "7,99€",
+    "originalPrice": "39,99€",
+    "discount": 80,
     "isFree": false,
     "categories": [
       {
@@ -4570,7 +4578,7 @@ const wishlistGames = [
     "dateAdded": 1692999473,
     "name": "Escape Simulator",
     "type": "game",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1435790/413708a2da512607f70bb22b29270359586c6e5f/header.jpg?t=1791969592",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1435790/413708a2da512607f70bb22b29270359586c6e5f/header.jpg?t=1795254692",
     "description": "Un juego de enigmas en primera persona al que puedes jugar en solitario o cooperativamente en línea. Descubre un conjunto de salas de escape totalmente interactivas. ¡Traslada muebles, recoge y examínalo todo, rompe vasijas y destruye candados! Este juego es compatible con salas comunitarias.",
     "price": "16,99€",
     "originalPrice": null,
@@ -4928,9 +4936,9 @@ const wishlistGames = [
     "type": "game",
     "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1497440/header.jpg?t=1763721043",
     "description": "De Jeppe Carlsen, el diseñador principal de juegos de LIMBO e INSIDE, COCOON te lleva a una aventura a través de mundos dentro de mundos. Domina la mecánica de salto de mundo para desentrañar un misterio cósmico.",
-    "price": "22,99€",
-    "originalPrice": null,
-    "discount": 0,
+    "price": "9,19€",
+    "originalPrice": "22,99€",
+    "discount": 60,
     "isFree": false,
     "categories": [
       {
@@ -5350,7 +5358,7 @@ const wishlistGames = [
     "dateAdded": 1793929183,
     "name": "TankRat",
     "type": "game",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1637460/2c6d522ef6026113b561b60000c813d7e2df6a93/header.jpg?t=1787688772",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1637460/2c6d522ef6026113b561b60000c813d7e2df6a93/header.jpg?t=1795087488",
     "description": "Un mundo decadente en el que el acero ha vencido a la carne. Monstruos mecánicos rondan por una tierra desolada. Busca y destruye, hurga y desmonta, reconstruye tu vida desde los escombros. Serás lo que te lleves. Sobrevive al páramo. Llega a Highpoint.",
     "price": "Próximamente",
     "originalPrice": null,
@@ -5834,6 +5842,81 @@ const wishlistGames = [
     }
   },
   {
+    "appId": 2062430,
+    "priority": 0,
+    "dateAdded": 1794586446,
+    "name": "BALL x PIT",
+    "type": "game",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2062430/a157aa8de4bd9070194ddffb27c31636355dca05/header.jpg?t=1794503272",
+    "description": "BALL x PIT es un roguelite de supervivencia en el que hay que romper ladrillos, fusionar bolas y construir bases. Vence a enemigos con bolas que rebotan y peina el foso para ampliar tu hogar, generar recursos y reclutar a héroes.",
+    "price": "14,99€",
+    "originalPrice": null,
+    "discount": 0,
+    "isFree": false,
+    "categories": [
+      {
+        "id": 2,
+        "description": "Un jugador"
+      },
+      {
+        "id": 22,
+        "description": "Logros de Steam"
+      },
+      {
+        "id": 28,
+        "description": "Compat. total con mando"
+      },
+      {
+        "id": 55,
+        "description": "Compatible con DualShock"
+      },
+      {
+        "id": 56,
+        "description": "Compatible con DualShock"
+      },
+      {
+        "id": 57,
+        "description": "Compatible con DualSense"
+      },
+      {
+        "id": 58,
+        "description": "Compatible con DualSense"
+      },
+      {
+        "id": 23,
+        "description": "Steam Cloud"
+      },
+      {
+        "id": 25,
+        "description": "Tablas de clasificación de Steam"
+      },
+      {
+        "id": 62,
+        "description": "Préstamo familiar"
+      }
+    ],
+    "genres": [
+      {
+        "id": "1",
+        "description": "Acción"
+      },
+      {
+        "id": "23",
+        "description": "Indie"
+      }
+    ],
+    "releaseDate": "15 OCT 2025",
+    "comingSoon": false,
+    "developers": [
+      "Kenny Sun and Friends"
+    ],
+    "platforms": {
+      "windows": true,
+      "mac": true,
+      "linux": false
+    }
+  },
+  {
     "appId": 2093010,
     "priority": 0,
     "dateAdded": 1727870637,
@@ -6178,7 +6261,7 @@ const wishlistGames = [
     "dateAdded": 1709432105,
     "name": "Deep Rock Galactic: Survivor",
     "type": "game",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2321470/header.jpg?t=1793892091",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2321470/0e8c1c1b24117b18cf37cac700440a836249a79b/header_alt_assets_13.jpg?t=1794920587",
     "description": "DEEP ROCK GALACTIC: SURVIVOR es un auto-shooter de supervivencia para un jugador. Acaba con hordas de letales alienígenas, descubre tesoros, y sobrevive desbloqueando poderosas mejoras del arsenal de la saga Deep Rock Galactic. ¡Ahora le toca a un solo enano enfrentarse a todo el planeta Hoxxes!",
     "price": "12,99€",
     "originalPrice": null,
@@ -7185,7 +7268,7 @@ const wishlistGames = [
     "dateAdded": 1791801296,
     "name": "over the hill",
     "type": "game",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2929250/header.jpg?t=1793102846",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2929250/header.jpg?t=1794912780",
     "description": "Explora el mundo en la época dorada del todoterreno. Conduce vehículos 4x4 clásicos de los años 60 a los 80 por caminos exigentes y paisajes espectaculares, ya sea por tu cuenta o con amigos.",
     "price": "24,99€",
     "originalPrice": null,
@@ -7298,7 +7381,7 @@ const wishlistGames = [
     "releaseDate": "14 OCT 2026",
     "comingSoon": false,
     "developers": [
-      "Funselektor Labs Inc."
+      "Funselektor"
     ],
     "platforms": {
       "windows": true,
@@ -8073,7 +8156,7 @@ const wishlistGames = [
     "dateAdded": 1760562081,
     "name": "CloverPit",
     "type": "game",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3314790/8ba81356b84aa937573fa29fdd708dbd96b01537/header.jpg?t=1794495902",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3314790/8ba81356b84aa937573fa29fdd708dbd96b01537/header.jpg?t=1794909983",
     "description": "Un juego «rogue-lite» con máquinas tragaperras de pesadilla. Apuesta tu vida en un simulador de deuda interminable.",
     "price": "6,99€",
     "originalPrice": "9,99€",
@@ -8148,7 +8231,7 @@ const wishlistGames = [
     "dateAdded": 1743617698,
     "name": "Tales Beyond The Tomb - The Farm's Secret",
     "type": "game",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3374720/2050bbb103a7a2cf7cdfe30b6d08623968ccdabf/header.jpg?t=1783817170",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3374720/2050bbb103a7a2cf7cdfe30b6d08623968ccdabf/header.jpg?t=1794946629",
     "description": "Dragged into a web of secrets and lies, Samantha seems to be part of a puzzle impossible to solve. What once seemed obvious soon turns into something far more sinister, and the line between villain and victim begins to blur.",
     "price": "4,99€",
     "originalPrice": null,
@@ -8207,7 +8290,7 @@ const wishlistGames = [
     "dateAdded": 1794079328,
     "name": "CONTROL Resonant",
     "type": "game",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669870/1e0c76e4253d347bb1304c3f213570251d924edf/header.jpg?t=1794586294",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669870/1e0c76e4253d347bb1304c3f213570251d924edf/header.jpg?t=1795010502",
     "description": "Explora un Manhattan deformado al borde de la aniquilación sobrenatural en este emocionante RPG de acción y aventuras. Desata los extraordinarios poderes de Dylan Faden mientras lucha por su humanidad y nuestra supervivencia contra una amenaza cósmica que desafía a la realidad.",
     "price": "59,99€",
     "originalPrice": null,
@@ -8365,7 +8448,7 @@ const wishlistGames = [
     "dateAdded": 1792972654,
     "name": "Neuron Activation",
     "type": "game",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3978110/7922e77c61ca7662ce29ae140f5f43eb337b2360/header.jpg?t=1794033715",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3978110/7922e77c61ca7662ce29ae140f5f43eb337b2360/header.jpg?t=1794827411",
     "description": "Una caja antiestrés digital repleta de microdesafíos cargados de dopamina. Pulsa botones. Dispara a objetivos. Encadena acciones para conseguir puntuaciones más altas. Completa todas las tareas. No hagas preguntas.",
     "price": "6,79€",
     "originalPrice": null,
@@ -8451,12 +8534,67 @@ const wishlistGames = [
     }
   },
   {
+    "appId": 3985880,
+    "priority": 0,
+    "dateAdded": 1794867788,
+    "name": "INTERVOID",
+    "type": "game",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3985880/213d08bcd2738889a594d0e00ca0a902cbd41b4b/header.jpg?t=1794621542",
+    "description": "Un juego de terror cooperativo para 2-4 jugadores. Habéis sido devueltos de entre los muertos para descubrir qué ocurrió en un complejo subterráneo. Resolved sus acertijos, superad sus pruebas y detened a quien os mató.",
+    "price": "Próximamente",
+    "originalPrice": null,
+    "discount": 0,
+    "isFree": false,
+    "categories": [
+      {
+        "id": 1,
+        "description": "Multijugador"
+      },
+      {
+        "id": 9,
+        "description": "Cooperativo"
+      },
+      {
+        "id": 38,
+        "description": "Cooperativo en línea"
+      },
+      {
+        "id": 62,
+        "description": "Préstamo familiar"
+      }
+    ],
+    "genres": [
+      {
+        "id": "1",
+        "description": "Acción"
+      },
+      {
+        "id": "23",
+        "description": "Indie"
+      },
+      {
+        "id": "29",
+        "description": "Multijugador masivo"
+      }
+    ],
+    "releaseDate": "1.ᵉʳ trimestre del 2027",
+    "comingSoon": true,
+    "developers": [
+      "Eclipse Point"
+    ],
+    "platforms": {
+      "windows": true,
+      "mac": false,
+      "linux": false
+    }
+  },
+  {
     "appId": 4077740,
     "priority": 0,
     "dateAdded": 1782507874,
     "name": "PUBG: Black Budget",
     "type": "game",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4077740/e3c88f8c14e6529756473b9acfe5bca9be914162/header.jpg?t=1778467112",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4077740/e3c88f8c14e6529756473b9acfe5bca9be914162/header.jpg?t=1795127653",
     "description": "PUBG: Black Budget is an extraction shooter built around tension, survival, and the unknown. Join a classified operation and uncover the secrets of a mysterious island trapped in a time loop.",
     "price": "Próximamente",
     "originalPrice": null,
@@ -8956,8 +9094,8 @@ const wishlistGames = [
     "dateAdded": 1793817233,
     "name": "WarFront",
     "type": "game",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5344530/041255358c1a5793cfa379f12376c8d1cef5ba2f/header_alt_assets_0.jpg?t=1794639982",
-    "description": "Oil is the only money, and every barrel has to drive home. Take the rigs, hold your roads and cut theirs: a blown bridge starves an army faster than any tank. A pixel RTS on maps never the same twice, with a seven-level campaign from the burning wells of Iraq to New York harbour.",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5344530/041255358c1a5793cfa379f12376c8d1cef5ba2f/header_alt_assets_0.jpg?t=1795288901",
+    "description": "Oil is the only money, and every barrel has to drive home. Take the rigs, hold your roads and cut theirs: a blown bridge starves an army faster than any tank. A pixel RTS on nine hand-built maps, against bots or online, with a map editor and a zombie survival mode.",
     "price": "Próximamente",
     "originalPrice": null,
     "discount": 0,
@@ -9030,16 +9168,289 @@ const wishlistGames = [
     }
   },
   {
-    "appId": 2062430,
+    "appId": 5534190,
     "priority": 0,
-    "dateAdded": 1794586446,
-    "name": "BALL x PIT",
+    "dateAdded": 1794926064,
+    "name": "Aveltuner",
     "type": "game",
-    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2062430/a157aa8de4bd9070194ddffb27c31636355dca05/header.jpg?t=1794503272",
-    "description": "BALL x PIT es un roguelite de supervivencia en el que hay que romper ladrillos, fusionar bolas y construir bases. Vence a enemigos con bolas que rebotan y peina el foso para ampliar tu hogar, generar recursos y reclutar a héroes.",
-    "price": "7,49€",
-    "originalPrice": "14,99€",
-    "discount": 50,
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5534190/7c2392a633811b4aa8271029c9c5dbaaf13da7f3/header.jpg?t=1794329286",
+    "description": "Aveltuner es un juego de exploración y fantasía donde progresas al comprender la magia, no al desbloquear talentos. Explora un mundo abierto lleno de matices, estudia, altera y crea magia y descubre verdades ocultas. Lo que aprendas cambiará tu forma de ver el mundo e interactuar con él.",
+    "price": "Próximamente",
+    "originalPrice": null,
+    "discount": 0,
+    "isFree": false,
+    "categories": [
+      {
+        "id": 2,
+        "description": "Un jugador"
+      },
+      {
+        "id": 62,
+        "description": "Préstamo familiar"
+      }
+    ],
+    "genres": [
+      {
+        "id": "25",
+        "description": "Aventura"
+      },
+      {
+        "id": "28",
+        "description": "Simuladores"
+      }
+    ],
+    "releaseDate": "Por confirmarse",
+    "comingSoon": true,
+    "developers": [
+      "Karigami"
+    ],
+    "platforms": {
+      "windows": true,
+      "mac": false,
+      "linux": false
+    }
+  },
+  {
+    "appId": 5117550,
+    "priority": 0,
+    "dateAdded": 1794926808,
+    "name": "Fart Together",
+    "type": "game",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5117550/c66187f3c4e60f8b6337bac7a0e35fe4a53c57a0/header.jpg?t=1795160437",
+    "description": "Fart Together es un juego cooperativo basado en la física en el que 2–4 jugadores impulsan una misma balsa a pedos. Coordinad la dirección, el ritmo y la potencia con vuestros amigos para superar exigentes circuitos de obstáculos.",
+    "price": "Próximamente",
+    "originalPrice": null,
+    "discount": 0,
+    "isFree": false,
+    "categories": [
+      {
+        "id": 1,
+        "description": "Multijugador"
+      },
+      {
+        "id": 49,
+        "description": "JcJ"
+      },
+      {
+        "id": 36,
+        "description": "JcJ en línea"
+      },
+      {
+        "id": 9,
+        "description": "Cooperativo"
+      },
+      {
+        "id": 38,
+        "description": "Cooperativo en línea"
+      },
+      {
+        "id": 39,
+        "description": "Coop. a pantalla (com)partida"
+      },
+      {
+        "id": 24,
+        "description": "Pantalla partida/compartida"
+      },
+      {
+        "id": 28,
+        "description": "Compat. total con mando"
+      },
+      {
+        "id": 67,
+        "description": "Comodidad de la cámara"
+      },
+      {
+        "id": 68,
+        "description": "Controles de volumen personalizados"
+      },
+      {
+        "id": 78,
+        "description": "Dificultad ajustable"
+      },
+      {
+        "id": 80,
+        "description": "#category_playable_at_your_own_pace"
+      },
+      {
+        "id": 74,
+        "description": "Jugable sin restricciones de tiempo"
+      },
+      {
+        "id": 55,
+        "description": "Compatible con DualShock"
+      },
+      {
+        "id": 56,
+        "description": "Compatible con DualShock"
+      },
+      {
+        "id": 57,
+        "description": "Compatible con DualSense"
+      },
+      {
+        "id": 58,
+        "description": "Compatible con DualSense"
+      },
+      {
+        "id": 69,
+        "description": "Sonido estéreo"
+      },
+      {
+        "id": 70,
+        "description": "Sonido envolvente"
+      },
+      {
+        "id": 23,
+        "description": "Steam Cloud"
+      },
+      {
+        "id": 25,
+        "description": "Tablas de clasificación de Steam"
+      },
+      {
+        "id": 44,
+        "description": "Remote Play Together"
+      },
+      {
+        "id": 62,
+        "description": "Préstamo familiar"
+      },
+      {
+        "id": 63,
+        "description": "Steam Timeline"
+      }
+    ],
+    "genres": [
+      {
+        "id": "1",
+        "description": "Acción"
+      },
+      {
+        "id": "25",
+        "description": "Aventura"
+      },
+      {
+        "id": "4",
+        "description": "Casual"
+      },
+      {
+        "id": "23",
+        "description": "Indie"
+      },
+      {
+        "id": "9",
+        "description": "Carreras"
+      },
+      {
+        "id": "3",
+        "description": "Rol"
+      },
+      {
+        "id": "37",
+        "description": "Free to Play"
+      }
+    ],
+    "releaseDate": "7 DIC 2026",
+    "comingSoon": true,
+    "developers": [
+      "GamesMrkt"
+    ],
+    "platforms": {
+      "windows": true,
+      "mac": false,
+      "linux": false
+    }
+  },
+  {
+    "appId": 4450620,
+    "priority": 0,
+    "dateAdded": 1794934975,
+    "name": "GRAIN ROT",
+    "type": "game",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4450620/697974067797577ee1803c37a44b4217d886502a/header.jpg?t=1793646224",
+    "description": "Un juego de terror cooperativo de construcción y extracción ambientado en un erial calcinado. Desciende con amigos en ruina cambiantes, saquea muebles y arrampla con botín antes de que lleguen los corruptos. ¡Sal con vida, reconstruye tu puesto avanzado y mejora tus opciones para la próxima ronda!",
+    "price": "9,99€",
+    "originalPrice": null,
+    "discount": 0,
+    "isFree": false,
+    "categories": [
+      {
+        "id": 2,
+        "description": "Un jugador"
+      },
+      {
+        "id": 1,
+        "description": "Multijugador"
+      },
+      {
+        "id": 9,
+        "description": "Cooperativo"
+      },
+      {
+        "id": 38,
+        "description": "Cooperativo en línea"
+      },
+      {
+        "id": 28,
+        "description": "Compat. total con mando"
+      },
+      {
+        "id": 68,
+        "description": "Controles de volumen personalizados"
+      },
+      {
+        "id": 80,
+        "description": "#category_playable_at_your_own_pace"
+      },
+      {
+        "id": 74,
+        "description": "Jugable sin restricciones de tiempo"
+      },
+      {
+        "id": 69,
+        "description": "Sonido estéreo"
+      },
+      {
+        "id": 62,
+        "description": "Préstamo familiar"
+      }
+    ],
+    "genres": [
+      {
+        "id": "1",
+        "description": "Acción"
+      },
+      {
+        "id": "23",
+        "description": "Indie"
+      },
+      {
+        "id": "28",
+        "description": "Simuladores"
+      }
+    ],
+    "releaseDate": "7 AGO 2026",
+    "comingSoon": false,
+    "developers": [
+      "Beck & Branch Games"
+    ],
+    "platforms": {
+      "windows": true,
+      "mac": false,
+      "linux": false
+    }
+  },
+  {
+    "appId": 4540840,
+    "priority": 0,
+    "dateAdded": 1794947631,
+    "name": "DIOXIDE",
+    "type": "game",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4540840/5a039ebb23ef5c860375cc5d7136afbaa0446ec1/header.jpg?t=1787770994",
+    "description": "DIOXIDE es un FPS táctico con elementos soulslike ambientado en un mundo distópico arrasado por la decadencia industrial. Destruye pesadillas neoantiguas, saquea las ruinas de una civilización y levanta el último santuario del ser humano. Morirás. Volverás a imprimirte. ¿Conservarás la humanidad?",
+    "price": "Próximamente",
+    "originalPrice": null,
+    "discount": 0,
     "isFree": false,
     "categories": [
       {
@@ -9071,12 +9482,8 @@ const wishlistGames = [
         "description": "Compatible con DualSense"
       },
       {
-        "id": 23,
-        "description": "Steam Cloud"
-      },
-      {
-        "id": 25,
-        "description": "Tablas de clasificación de Steam"
+        "id": 59,
+        "description": "Compatible con Steam Input"
       },
       {
         "id": 62,
@@ -9093,10 +9500,207 @@ const wishlistGames = [
         "description": "Indie"
       }
     ],
-    "releaseDate": "15 OCT 2025",
+    "releaseDate": "Próximamente",
+    "comingSoon": true,
+    "developers": [
+      "Byte Barrel"
+    ],
+    "platforms": {
+      "windows": true,
+      "mac": false,
+      "linux": false
+    }
+  },
+  {
+    "appId": 3839680,
+    "priority": 0,
+    "dateAdded": 1795210477,
+    "name": "BLIGHTFALL",
+    "type": "game",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3839680/50df4b7de464c3c2996a1a6a8f83386581550e8a/header.jpg?t=1795264622",
+    "description": "※ FEED THE SHRINES [▰▰▰▱▱] ※ BLIGHTFALL is a fast-moving 1–4 player FPS roguelike. Hold the zone, dash-reap the wounded, stack loot into broken builds, breach the rift, and kill what answers. ⟦ TIME FEEDS THEM // KILL FASTER ⟧",
+    "price": "Próximamente",
+    "originalPrice": null,
+    "discount": 0,
+    "isFree": false,
+    "categories": [
+      {
+        "id": 2,
+        "description": "Un jugador"
+      },
+      {
+        "id": 1,
+        "description": "Multijugador"
+      },
+      {
+        "id": 9,
+        "description": "Cooperativo"
+      },
+      {
+        "id": 38,
+        "description": "Cooperativo en línea"
+      },
+      {
+        "id": 18,
+        "description": "Compat. parcial con mando"
+      },
+      {
+        "id": 23,
+        "description": "Steam Cloud"
+      },
+      {
+        "id": 25,
+        "description": "Tablas de clasificación de Steam"
+      },
+      {
+        "id": 62,
+        "description": "Préstamo familiar"
+      }
+    ],
+    "genres": [
+      {
+        "id": "1",
+        "description": "Acción"
+      }
+    ],
+    "releaseDate": "Próximamente",
+    "comingSoon": true,
+    "developers": [
+      "Voski"
+    ],
+    "platforms": {
+      "windows": true,
+      "mac": false,
+      "linux": false
+    }
+  },
+  {
+    "appId": 5066010,
+    "priority": 0,
+    "dateAdded": 1795292477,
+    "name": "Here Comes the Horde",
+    "type": "game",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5066010/660ba25cbec114093ff8245eeafc64e779518a05/header.jpg?t=1795351117",
+    "description": "«Here Comes the Horde» es un juego de combate automático e incremental en el que mandas tropas a defender tu castillo contra hordas de muertos vivientes. Sobrevive a los ataques, desbloquea nuevas unidades, consigue poderosas habilidades e invade la pantalla con tropas por doquier.",
+    "price": "4,89€",
+    "originalPrice": "6,99€",
+    "discount": 30,
+    "isFree": false,
+    "categories": [
+      {
+        "id": 2,
+        "description": "Un jugador"
+      },
+      {
+        "id": 22,
+        "description": "Logros de Steam"
+      },
+      {
+        "id": 23,
+        "description": "Steam Cloud"
+      },
+      {
+        "id": 62,
+        "description": "Préstamo familiar"
+      }
+    ],
+    "genres": [
+      {
+        "id": "4",
+        "description": "Casual"
+      },
+      {
+        "id": "23",
+        "description": "Indie"
+      },
+      {
+        "id": "3",
+        "description": "Rol"
+      }
+    ],
+    "releaseDate": "16 NOV 2026",
     "comingSoon": false,
     "developers": [
-      "Kenny Sun and Friends"
+      "Polished Games"
+    ],
+    "platforms": {
+      "windows": true,
+      "mac": false,
+      "linux": false
+    }
+  },
+  {
+    "appId": 3470500,
+    "priority": 0,
+    "dateAdded": 1795307297,
+    "name": "Ember and Blade",
+    "type": "game",
+    "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3470500/dd4c4609e5c2b77b8d6e0472d18ec2dc114caf05/header.jpg?t=1792977628",
+    "description": "Conviértete en el cazador inmortal y enfréntate al archidemonio Asmodeo. Ábrete paso entre oleadas de balas, mídete con jefes al estilo Souls, y aprovecha las bendiciones celestiales que transforman tus poderes en cada intento. Los demonios se alzan... es hora de empuñar tu espada.",
+    "price": "Próximamente",
+    "originalPrice": null,
+    "discount": 0,
+    "isFree": false,
+    "categories": [
+      {
+        "id": 2,
+        "description": "Un jugador"
+      },
+      {
+        "id": 28,
+        "description": "Compat. total con mando"
+      },
+      {
+        "id": 13,
+        "description": "Subtítulos disponibles"
+      },
+      {
+        "id": 60,
+        "description": "Se recomienda usar un mando"
+      },
+      {
+        "id": 55,
+        "description": "Compatible con DualShock"
+      },
+      {
+        "id": 56,
+        "description": "Compatible con DualShock"
+      },
+      {
+        "id": 57,
+        "description": "Compatible con DualSense"
+      },
+      {
+        "id": 58,
+        "description": "Compatible con DualSense"
+      },
+      {
+        "id": 23,
+        "description": "Steam Cloud"
+      },
+      {
+        "id": 62,
+        "description": "Préstamo familiar"
+      }
+    ],
+    "genres": [
+      {
+        "id": "1",
+        "description": "Acción"
+      },
+      {
+        "id": "3",
+        "description": "Rol"
+      },
+      {
+        "id": "70",
+        "description": "Acceso anticipado"
+      }
+    ],
+    "releaseDate": "7 ENE 2027",
+    "comingSoon": true,
+    "developers": [
+      "LINE Games Corporation"
     ],
     "platforms": {
       "windows": true,
@@ -9106,4 +9710,4 @@ const wishlistGames = [
   }
 ]
 
-const wishlistLastUpdate = "2026-11-15T13:27:28.965Z"
+const wishlistLastUpdate = "2026-11-22T14:03:00.008Z"
